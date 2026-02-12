@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Te amoo ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Corazones flotantes de fondo -->
+    <div class="hearts-container" id="heartsContainer"></div>
+    
+    <!-- Encabezado principal -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="title-animate">Te amooo</h1>
+            <p class="subtitle-animate">Te amo profundamente. Perdóname por no estar tan presente como mereces. 
+            </p>
+            <div class="heart-icon">❤️</div>
+        </div>
+    </header>
+
+    <!-- Sección de mensaje romántico -->
+    <section class="love-message">
+        <div class="container">
+            <h2>Para ti, mi princesita peshosha</h2>
+            <p class="message-text">
+                Cada momento a tu lado es algo que valoro de verdad. No he estado tan presente como debería, y lo reconozco. No es falta de amor, es falta de organización, y eso lo voy a corregir porque tú eres importante para mí.
+
+Te amo, y no lo digo por decirlo. Quiero estar más contigo, compartir más tiempo, crecer a tu lado y construir algo sólido. No quiero ser alguien que aparece cuando puede; quiero ser alguien en quien puedas confiar siempre.
+
+No pienso perderte por descuido. Eres una prioridad en mi vida, y voy a demostrarlo con hechos, no solo palabras.
+            </p>
+            <p class="message-signature">Con todo mi amor ❤️</p>
+        </div>
+    </section>
+
+    <!-- Galería de fotos -->
+    <section class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Nuestros Momentos</h2>
+            <div class="gallery-grid" id="gallery">
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline de la relación -->
+    <section class="timeline-section">
+        <div class="container">
+            <h2 class="section-title">Nuestra Historia</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">Primer Día</div>
+                    <div class="timeline-content">
+                        <h3>Nos conocimos</h3>
+                        <p>El día que mi vida cambió para siempre fue cuando te conoci
+                            recuerdo bien que nos citamos para ir a comer yo esperaba en la banca de las
+                            islas mientras me decias estoy llenando agua cosa que estaba ancioso por conocerte
+                            fues espectacular me hubiera gustado tener foto de ese dia cuando me decias que las orejas
+                            se me ponias caliente muejeje fue algo bonito ese dia la verdad
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">Primera Cita</div>
+                    <div class="timeline-content">
+                        <h3>Nuestra primera cita</h3>
+                        <p>fue de Nervios para mi, sonrisas algo bonito me gusto nuestra cita fue en el comedor 
+                            pero fue algo especial de ahi saliamos al bosque ahi haciamos picnick veiamos peliculas todavia
+                            me acuerdo que vimos sherk y deciamos ya merito llegamos.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Mi declaracion</div>
+                    <div class="timeline-content">
+                        <h3>Ese dia no sabia como hacerlo</h3>
+                        <p>La verdad ese dia me moria de nervios era un dia especial octubre 17 por que en mi cumpleaños
+                            me regalaste las pantalonetas me sentia tan bien con manito me fui al centro y dije hoy es el dia 
+                            yo estaba decido hasta que lo hice fue un momento especial te amooo y te seguire amando mi vida
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">Hoy</div>
+                    <div class="timeline-content">
+                        <h3>Cada día más enamorado</h3>
+                        <p>Tenemos problemas pero en el versiculo de la biblia corintios capitulo 13 versiculo 4 - 7
+                            dice que hay que ser paciente bondadoso todo se espera, yo se mi vida que te hago daño de esa manera
+                        pero permiteme una tercera oportunidad porfiis mi vida :C lo que menos quiero es perderte </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reasons-section">
+        <div class="container">
+            <h2 class="section-title">Razones por las que te amo</h2>
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <div class="reason-icon">😊</div>
+                    <h3>Tu sonrisa</h3>
+                    <p>Ilumina cada uno de mis días siempre te lo he dicho</p>
+                </div>
+                
+                <div class="reason-card">
+                    <div class="reason-icon">💝</div>
+                    <h3>Tu corazón</h3>
+                    <p>Tan noble y lleno de amor</p>
+                </div>
+                
+                <div class="reason-card">
+                    <div class="reason-icon">✨</div>
+                    <h3>Tu esencia</h3>
+                    <p>Única e incomparable me encanta cuando sacas el dedito de enmedio</p>
+                </div>
+                
+                <div class="reason-card">
+                    <div class="reason-icon">🌟</div>
+                    <h3>Tu apoyo</h3>
+                    <p>Siempre estás ahí para mí y tambien quiero estar siempre para ti</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <div class="modal" id="photoModal">
+        <span class="modal-close">&times;</span>
+        <div class="modal-content">
+            <img class="modal-image" id="modalImage" src="" alt="">
+            <div class="modal-caption" id="modalCaption"></div>
+        </div>
+        <button class="modal-nav modal-prev" id="prevBtn">&#10094;</button>
+        <button class="modal-nav modal-next" id="nextBtn">&#10095;</button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>❤️ Con todo mi amor para ti ❤️</p>
+            <p class="footer-date">San Valentín 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
